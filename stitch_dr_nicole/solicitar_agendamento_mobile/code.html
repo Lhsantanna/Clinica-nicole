@@ -1,0 +1,215 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solicitar Agendamento — Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#41172B',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#5B2C41',
+        'on-primary-container': '#FFECF1',
+        'secondary': '#2D5A50',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#D6EFE7',
+        'on-secondary-container': '#143830',
+        'tertiary': '#4A5D46',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#DCE8D8',
+        'on-tertiary-container': '#1E2E1B',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'success': '#1F5E3B',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F0DE',
+        'on-success-container': '#0B331C',
+        'background': '#FCF9F7',
+        'on-background': '#1B1C1B',
+        'surface': '#FCF9F7',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F6F3F1',
+        'surface-container': '#F0EDEB',
+        'surface-container-high': '#EAE8E6',
+        'surface-container-highest': '#E5E2E0',
+        'on-surface': '#1B1C1B',
+        'surface-variant': '#F1DEE3',
+        'on-surface-variant': '#504348',
+        'outline': '#827378',
+        'outline-variant': '#D4C2C7',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'page-x-mobile': '20px',
+        'page-x-desktop': '32px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Crimson+Pro:wght@600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="px-page-x-mobile py-md flex items-center justify-between gap-sm">
+      <a href="../home-mobile/HomeMobile.html" class="inline-flex items-center gap-xs font-label text-label-lg text-primary" data-design-text-token="label-lg">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        Voltar
+      </a>
+      <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Agendamento</span>
+      <span class="w-10"></span>
+    </div>
+  </header>
+
+  <main class="flex-1 px-page-x-mobile py-xl flex flex-col gap-lg">
+    <div class="flex flex-col gap-xs">
+      <h1 class="font-display text-display-lg-mobile text-on-surface" data-design-text-token="display-lg-mobile">Solicitar agendamento</h1>
+      <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+        O horário será confirmado pela equipe do consultório após o envio do pedido.
+      </p>
+    </div>
+
+    <div id="bm-success" hidden role="status" class="p-md rounded-lg bg-success-container text-on-success-container font-body text-body-sm" data-design-text-token="body-sm">
+      Solicitação enviada. A clínica entrará em contato para confirmar seu horário.
+    </div>
+
+    <form onsubmit="handleMobileBooking(event)" class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg flex flex-col gap-md" novalidate>
+      <label class="flex flex-col gap-xs">
+        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Nome completo *</span>
+        <input id="bm-name" type="text" placeholder="Seu nome ou do responsável" class="w-full rounded-lg border border-outline bg-surface-container-lowest px-md py-sm font-body text-body-md text-on-surface">
+        <span id="bm-name-err" hidden role="alert" class="font-body text-body-sm text-error" data-design-text-token="body-sm">Informe seu nome.</span>
+      </label>
+
+      <label class="flex flex-col gap-xs">
+        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Telefone ou WhatsApp *</span>
+        <input id="bm-phone" type="tel" inputmode="numeric" placeholder="(11) 90000-0000" class="w-full rounded-lg border border-outline bg-surface-container-lowest px-md py-sm font-body text-body-md text-on-surface">
+        <span id="bm-phone-err" hidden role="alert" class="font-body text-body-sm text-error" data-design-text-token="body-sm">Informe um telefone com DDD.</span>
+      </label>
+
+      <label class="flex flex-col gap-xs">
+        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Preferência de período *</span>
+        <select id="bm-period" class="w-full rounded-lg border border-outline bg-surface-container-lowest px-md py-sm font-body text-body-md text-on-surface">
+          <option value>Selecione uma preferência</option>
+          <option value="manha">Manhã (9h às 12h)</option>
+          <option value="tarde">Tarde (13h às 18h)</option>
+          <option value="sabado">Sábado (9h às 18h)</option>
+        </select>
+        <span id="bm-period-err" hidden role="alert" class="font-body text-body-sm text-error" data-design-text-token="body-sm">Escolha uma preferência.</span>
+      </label>
+
+      <label class="flex flex-col gap-xs">
+        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Motivo geral *</span>
+        <select id="bm-reason" class="w-full rounded-lg border border-outline bg-surface-container-lowest px-md py-sm font-body text-body-md text-on-surface">
+          <option value>Selecione o motivo geral</option>
+          <option value="avaliacao">Avaliação odontológica</option>
+          <option value="prevencao">Prevenção / limpeza</option>
+          <option value="infantil">Atendimento infantil</option>
+          <option value="urgencia">Urgência / dor dentária</option>
+          <option value="outro">Outro atendimento</option>
+        </select>
+        <span id="bm-reason-err" hidden role="alert" class="font-body text-body-sm text-error" data-design-text-token="body-sm">Selecione o motivo geral.</span>
+      </label>
+
+      <button type="submit" class="w-full py-md rounded-full bg-primary text-on-primary font-label text-label-lg" data-design-text-token="label-lg">Solicitar agendamento</button>
+      <button type="button" onclick="openContactNotice(&#39;WhatsApp&#39;, &#39;(11) 94532-5894&#39;)" class="w-full py-md rounded-full bg-secondary text-on-secondary font-label text-label-lg" data-design-text-token="label-lg">Continuar pelo WhatsApp</button>
+    </form>
+  </main>
+
+  <div id="prototype-notice" hidden role="dialog" aria-modal="true" class="fixed inset-0 z-50 bg-on-surface/40 flex items-center justify-center p-md">
+    <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg w-full max-w-sm flex flex-col gap-md">
+      <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Destino da ação no protótipo</h3>
+      <p id="notice-body" class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"></p>
+      <button type="button" onclick="closeContactNotice()" class="w-full py-sm rounded-full bg-primary text-on-primary font-label text-label-lg" data-design-text-token="label-lg">Entendi</button>
+    </div>
+  </div>
+
+  <script>
+    function handleMobileBooking(e) {
+      e.preventDefault();
+      var n = document.getElementById('bm-name').value.trim();
+      var p = document.getElementById('bm-phone').value.trim();
+      var per = document.getElementById('bm-period').value;
+      var r = document.getElementById('bm-reason').value;
+      document.getElementById('bm-name-err').hidden = !!n;
+      document.getElementById('bm-phone-err').hidden = !!p;
+      document.getElementById('bm-period-err').hidden = !!per;
+      document.getElementById('bm-reason-err').hidden = !!r;
+      if (n && p && per && r) {
+        document.getElementById('bm-success').hidden = false;
+      }
+    }
+    function openContactNotice(channel, target) {
+      document.getElementById('notice-body').textContent = 'No site publicado, este botão abrirá o ' + channel + ' para ' + target + '.';
+      document.getElementById('prototype-notice').hidden = false;
+    }
+    function closeContactNotice() {
+      document.getElementById('prototype-notice').hidden = true;
+    }
+  </script>
+
+
+</body></html>
