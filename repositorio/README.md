@@ -29,6 +29,7 @@ Os comentários em cada módulo explicam o papel dos trechos e os conceitos Reac
 
 - Gere a versão de produção com `npm run build`. Os arquivos publicáveis ficam em `dist/`.
 - Publique o conteúdo de `dist/` em uma hospedagem estática. Configure a hospedagem para encaminhar rotas desconhecidas para `index.html`, para que links como `/agendamento` continuem funcionando ao serem abertos diretamente.
+- Para a Vercel, use `repositorio` como diretório raiz do projeto, `npm run build` como comando de build e `dist` como diretório de saída. O arquivo `vercel.json` já configura o encaminhamento das rotas do React.
 - Os formulários validam os campos e preparam uma mensagem com os dados informados. A pessoa precisa abrir o WhatsApp, revisar e tocar em enviar; o site não envia nem armazena respostas.
 - O mapa usa um iframe do Google Maps. O site também incorpora Reels do Instagram e carrega fontes do Google, então esses serviços dependem de conexão e podem aplicar suas próprias políticas.
 - Antes de divulgar o endereço, confirme com a clínica o telefone/WhatsApp, endereço, horários, fotos e textos de depoimentos, além da autorização de uso das imagens e avaliações.
